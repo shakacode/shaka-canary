@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
-# The canary task adds a second function beside this one.
+# The greeting and farewell functions.
 module Greeting
   def self.hello = 'hello'
+
+  def self.farewell = 'goodbye'
 end
